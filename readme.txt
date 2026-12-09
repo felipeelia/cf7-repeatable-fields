@@ -5,7 +5,7 @@ Tags:         contact form 7, cf7, repeater, repeatable
 Requires at least: 7.1
 Requires PHP: 8.3
 Requires Plugins: contact-form-7
-Tested up to: 7.1.4
+Tested up to: 7.2
 Stable tag:   3.0.0
 License:      GPLv2 or later
 License URI:  http://www.gnu.org/licenses/gpl-2.0.html
